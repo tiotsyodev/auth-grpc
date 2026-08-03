@@ -1,0 +1,9 @@
+/storage/
+*.db
+*.exe
+*.test
+/bin/
+
+.idea/
+.vscode/
+.claude/settings.local.json
